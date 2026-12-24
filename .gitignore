@@ -1,0 +1,12 @@
+node_modules/
+dist/
+demo/out/
+test-results/
+test/fixtures/out/
+test/fixtures/*.mp4
+test/fixtures/*.jpg
+test/fixtures/*.png
+test/fixtures/*.pdf
+test/fixtures/*.zip
+test/fixtures/*.txt
+*.log
