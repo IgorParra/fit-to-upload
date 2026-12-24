@@ -1,0 +1,221 @@
+{
+  "extName": {
+    "message": "Fit to Upload"
+  },
+  "extDescription": {
+    "message": "Reduz vídeos, imagens, PDFs e ZIPs até caberem no limite de upload do site e refaz o envio. Roda no seu navegador."
+  },
+  "btnClose": {
+    "message": "Fechar"
+  },
+  "targetLabel": {
+    "message": "Tamanho-alvo"
+  },
+  "btnCompressSend": {
+    "message": "Comprimir e enviar"
+  },
+  "btnSendOriginal": {
+    "message": "Enviar original"
+  },
+  "btnDismiss": {
+    "message": "Dispensar"
+  },
+  "btnCancel": {
+    "message": "Cancelar"
+  },
+  "workingTitle": {
+    "message": "Comprimindo no seu navegador"
+  },
+  "working": {
+    "message": "$1 · $2%"
+  },
+  "workingRetry": {
+    "message": "$1 · segunda passada para caber · $2%"
+  },
+  "doneTitle": {
+    "message": "Arquivo trocado"
+  },
+  "wasSize": {
+    "message": "(antes $1)"
+  },
+  "download": {
+    "message": "Baixar $1"
+  },
+  "errorTitle": {
+    "message": "Não foi possível comprimir"
+  },
+  "titleBefore": {
+    "message": "Grande demais para este campo"
+  },
+  "reasonStated": {
+    "message": "Este campo aceita até $1."
+  },
+  "titleRejected": {
+    "message": "O site recusou este arquivo"
+  },
+  "reasonMessage": {
+    "message": "O site diz que o limite é $1."
+  },
+  "reasonHttp": {
+    "message": "O servidor recusou o envio (HTTP 413) sem informar o limite. Ajuste o alvo se souber."
+  },
+  "reasonUnknown": {
+    "message": "O site não informou o limite. Ajuste o alvo se souber."
+  },
+  "doneHint": {
+    "message": "Reenviado para o campo. Se o site tiver um botão Enviar, clique nele."
+  },
+  "doneGone": {
+    "message": "O campo de upload sumiu da página. Baixe o arquivo menor e anexe de novo."
+  },
+  "errTooSmall": {
+    "message": "Esse alvo é pequeno demais para este vídeo. Tente pelo menos $1 ou corte antes no editor."
+  },
+  "errNotReached": {
+    "message": "Não deu para ficar abaixo do alvo. O menor resultado foi $1."
+  },
+  "errUnsupported": {
+    "message": "Este tipo ou formato de arquivo não é suportado aqui."
+  },
+  "errDecode": {
+    "message": "Não foi possível ler este arquivo."
+  },
+  "errUnsupportedType": {
+    "message": "Escolha um vídeo, uma imagem, um PDF ou um ZIP."
+  },
+  "editorSubtitle": {
+    "message": "Comprima, corte e compacte, no seu computador"
+  },
+  "dropTitle": {
+    "message": "Solte arquivos aqui"
+  },
+  "dropSub": {
+    "message": "Vídeo, imagem, PDF ou ZIP. Vários arquivos viram um ZIP novo. Nada é enviado."
+  },
+  "chooseFile": {
+    "message": "Escolher arquivos"
+  },
+  "chooseAnother": {
+    "message": "Escolher outro arquivo"
+  },
+  "trimStart": {
+    "message": "Início"
+  },
+  "trimEnd": {
+    "message": "Fim"
+  },
+  "usePlayerTime": {
+    "message": "Usar tempo do player"
+  },
+  "selection": {
+    "message": "Seleção: $1 ($2 s)"
+  },
+  "btnCompress": {
+    "message": "Comprimir"
+  },
+  "resultTitle": {
+    "message": "Pronto"
+  },
+  "resultWas": {
+    "message": "antes $1 · $2 s"
+  },
+  "btnDownload": {
+    "message": "Baixar"
+  },
+  "factSize": {
+    "message": "Tamanho"
+  },
+  "factDuration": {
+    "message": "Duração"
+  },
+  "factResolution": {
+    "message": "Resolução"
+  },
+  "factFrameRate": {
+    "message": "Taxa de quadros"
+  },
+  "openEditor": {
+    "message": "Abrir o editor"
+  },
+  "siteLimitLabel": {
+    "message": "Limite neste site"
+  },
+  "btnSave": {
+    "message": "Salvar"
+  },
+  "btnClear": {
+    "message": "Limpar"
+  },
+  "btnForget": {
+    "message": "Esquecer limites aprendidos"
+  },
+  "siteUnavailable": {
+    "message": "Indisponível nesta página. Se a aba já estava aberta antes da instalação, recarregue-a."
+  },
+  "learnedCount": {
+    "message": "Limites aprendidos neste site: $1 campo(s)."
+  },
+  "learnedNone": {
+    "message": "Nenhum limite aprendido neste site."
+  },
+  "pdfInfo": {
+    "message": "Só as imagens internas são reduzidas. Texto, links e formulários ficam como estão."
+  },
+  "zipInfo": {
+    "message": "Maiores arquivos dentro:"
+  },
+  "newZipInfo": {
+    "message": "Estes arquivos vão para um ZIP novo:"
+  },
+  "newZipTitle": {
+    "message": "ZIP novo · $1 arquivo(s)"
+  },
+  "newZipName": {
+    "message": "arquivos.zip"
+  },
+  "lossyPdf": {
+    "message": "Reduzir as imagens (recodificar em JPEG)"
+  },
+  "lossyZip": {
+    "message": "Reduzir também fotos, vídeos e PDFs internos"
+  },
+  "btnCreateZip": {
+    "message": "Criar ZIP"
+  },
+  "btnOpen": {
+    "message": "Abrir"
+  },
+  "targetNone": {
+    "message": "sem limite"
+  },
+  "factFiles": {
+    "message": "Arquivos"
+  },
+  "alreadySmall": {
+    "message": "Nada a ganhar: o original já estava no menor tamanho possível aqui."
+  },
+  "skippedNote": {
+    "message": "Mantidos como estavam: $1"
+  },
+  "hintPdfText": {
+    "message": "PDFs com quase só texto diminuem pouco."
+  },
+  "errFolder": {
+    "message": "Pastas não são aceitas. Selecione os arquivos dentro delas."
+  },
+  "errPdfProtected": {
+    "message": "Este PDF é protegido por senha."
+  },
+  "errPdfSigned": {
+    "message": "Este PDF tem assinatura digital. Comprimir invalidaria a assinatura."
+  },
+  "errZipProtected": {
+    "message": "Este ZIP é protegido por senha."
+  },
+  "errZip64": {
+    "message": "Arquivos ZIP64 (acima de 4 GB ou 65.535 arquivos) não são suportados."
+  },
+  "errTooLarge": {
+    "message": "O resultado passaria de 4 GB ou 65.000 arquivos."
+  }
+}
