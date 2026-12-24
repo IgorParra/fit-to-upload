@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Claim portal (demo)</title>
+    <link rel="stylesheet" href="/demo/claim.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <span class="logo">◆</span>
+      <span class="brand">Claim portal</span>
+      <span class="tag">demo site</span>
+    </header>
+    <main>
+      <p class="crumb">Claim 48213 · Vehicle damage</p>
+      <h1>Add evidence</h1>
+      <p class="lead" id="lead">Attach photos or a short video of the damage.</p>
+
+      <section class="upload">
+        <p class="label" id="label">Photos and videos</p>
+        <p class="hint" id="hint" hidden></p>
+        <label class="pick">
+          <input type="file" id="evidence" accept="image/*,video/*" />
+          <span>Choose file</span>
+        </label>
+        <div id="file" class="file" hidden>
+          <span class="icon" id="icon">VIDEO</span>
+          <span id="fname"></span>
+          <span id="fsize" class="muted"></span>
+          <span id="fstate" class="state"></span>
+        </div>
+        <p id="error" class="error" hidden></p>
+      </section>
+
+      <button class="submit" type="button">Submit claim</button>
+    </main>
+    <div id="cursor" class="cursor" hidden></div>
+    <script src="/demo/claim.js"></script>
+  </body>
+</html>
