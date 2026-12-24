@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Upload test page</title>
+    <link rel="stylesheet" href="/site.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Upload test page</h1>
+      <p class="note">A fake site for end-to-end tests. Query parameters set how it refuses files.</p>
+      <div class="field">
+        <label for="photos" id="labelA">Photos and videos</label>
+        <input type="file" id="photos" multiple />
+        <div class="error" id="errA" hidden></div>
+      </div>
+      <div class="field" id="fieldB" hidden>
+        <label for="docs">Other documents</label>
+        <input type="file" id="docs" />
+        <div class="error" id="errB" hidden></div>
+      </div>
+      <ul id="log"></ul>
+    </main>
+    <script src="/site.js"></script>
+  </body>
+</html>

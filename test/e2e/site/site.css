@@ -1,0 +1,8 @@
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: #1f2328; background: #f6f8fa; }
+main { max-width: 640px; margin: 40px auto; padding: 24px; background: #fff; border: 1px solid #d0d7de; border-radius: 12px; }
+h1 { margin: 0 0 4px; font-size: 20px; }
+.note { margin: 0 0 20px; color: #57606a; }
+.field { display: grid; gap: 6px; margin-bottom: 18px; }
+label { font-weight: 600; }
+.error { color: #cf222e; font-weight: 600; }
+#log { padding-left: 18px; color: #1a7f37; }
