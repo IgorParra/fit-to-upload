@@ -1,0 +1,32 @@
+{
+  "name": "fit-to-upload",
+  "version": "0.2.0",
+  "description": "Chrome extension that shrinks videos and images to fit a site upload limit, then re-uploads them.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p . && tsc -p tsconfig.test.json",
+    "test:unit": "vitest run",
+    "test:e2e": "node test/e2e/run.mjs",
+    "test": "npm run typecheck && npm run test:unit && npm run build && npm run test:e2e",
+    "fixtures": "bash test/fixtures/make.sh",
+    "icons": "node scripts/icons.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.63.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@mediabunny/aac-encoder": "^1.66.8",
+    "fflate": "^0.8.4",
+    "mediabunny": "^1.66.8",
+    "pdf-lib": "^1.17.1"
+  },
+  "private": true,
+  "type": "module"
+}
