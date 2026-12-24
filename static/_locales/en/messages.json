@@ -1,0 +1,221 @@
+{
+  "extName": {
+    "message": "Fit to Upload"
+  },
+  "extDescription": {
+    "message": "Shrinks videos, images, PDFs and ZIPs to fit a site's upload limit, then uploads them again. Runs in your browser."
+  },
+  "btnClose": {
+    "message": "Close"
+  },
+  "targetLabel": {
+    "message": "Target size"
+  },
+  "btnCompressSend": {
+    "message": "Compress and send"
+  },
+  "btnSendOriginal": {
+    "message": "Send original"
+  },
+  "btnDismiss": {
+    "message": "Dismiss"
+  },
+  "btnCancel": {
+    "message": "Cancel"
+  },
+  "workingTitle": {
+    "message": "Compressing in your browser"
+  },
+  "working": {
+    "message": "$1 · $2%"
+  },
+  "workingRetry": {
+    "message": "$1 · second pass to fit · $2%"
+  },
+  "doneTitle": {
+    "message": "File replaced"
+  },
+  "wasSize": {
+    "message": "(was $1)"
+  },
+  "download": {
+    "message": "Download $1"
+  },
+  "errorTitle": {
+    "message": "Could not compress"
+  },
+  "titleBefore": {
+    "message": "Too big for this field"
+  },
+  "reasonStated": {
+    "message": "This field accepts up to $1."
+  },
+  "titleRejected": {
+    "message": "The site refused this file"
+  },
+  "reasonMessage": {
+    "message": "The site says the limit is $1."
+  },
+  "reasonHttp": {
+    "message": "The server refused the upload (HTTP 413) without saying the limit. Adjust the target if you know it."
+  },
+  "reasonUnknown": {
+    "message": "The site did not say the limit. Adjust the target if you know it."
+  },
+  "doneHint": {
+    "message": "Sent to the field again. If the site has a Send button, click it."
+  },
+  "doneGone": {
+    "message": "The upload field is gone from the page. Download the smaller file and attach it again."
+  },
+  "errTooSmall": {
+    "message": "That target is too small for this video. Try at least $1, or trim it first in the editor."
+  },
+  "errNotReached": {
+    "message": "Could not get under the target. The smallest result was $1."
+  },
+  "errUnsupported": {
+    "message": "This file type or format isn't supported here."
+  },
+  "errDecode": {
+    "message": "This file could not be read."
+  },
+  "errUnsupportedType": {
+    "message": "Choose a video, an image, a PDF or a ZIP."
+  },
+  "editorSubtitle": {
+    "message": "Compress, trim and zip, on your computer"
+  },
+  "dropTitle": {
+    "message": "Drop files here"
+  },
+  "dropSub": {
+    "message": "Video, image, PDF or ZIP. Several files become a new ZIP. Nothing is uploaded."
+  },
+  "chooseFile": {
+    "message": "Choose files"
+  },
+  "chooseAnother": {
+    "message": "Choose another file"
+  },
+  "trimStart": {
+    "message": "Start"
+  },
+  "trimEnd": {
+    "message": "End"
+  },
+  "usePlayerTime": {
+    "message": "Use player time"
+  },
+  "selection": {
+    "message": "Selection: $1 ($2 s)"
+  },
+  "btnCompress": {
+    "message": "Compress"
+  },
+  "resultTitle": {
+    "message": "Done"
+  },
+  "resultWas": {
+    "message": "was $1 · $2 s"
+  },
+  "btnDownload": {
+    "message": "Download"
+  },
+  "factSize": {
+    "message": "Size"
+  },
+  "factDuration": {
+    "message": "Duration"
+  },
+  "factResolution": {
+    "message": "Resolution"
+  },
+  "factFrameRate": {
+    "message": "Frame rate"
+  },
+  "openEditor": {
+    "message": "Open the editor"
+  },
+  "siteLimitLabel": {
+    "message": "Limit on this site"
+  },
+  "btnSave": {
+    "message": "Save"
+  },
+  "btnClear": {
+    "message": "Clear"
+  },
+  "btnForget": {
+    "message": "Forget learned limits"
+  },
+  "siteUnavailable": {
+    "message": "Not available on this page. If the tab was open before you installed the extension, reload it."
+  },
+  "learnedCount": {
+    "message": "Learned limits on this site: $1 field(s)."
+  },
+  "learnedNone": {
+    "message": "No learned limits on this site."
+  },
+  "pdfInfo": {
+    "message": "Only the images inside are reduced. Text, links and forms stay as they are."
+  },
+  "zipInfo": {
+    "message": "Largest files inside:"
+  },
+  "newZipInfo": {
+    "message": "These files go into a new ZIP:"
+  },
+  "newZipTitle": {
+    "message": "New ZIP · $1 file(s)"
+  },
+  "newZipName": {
+    "message": "files.zip"
+  },
+  "lossyPdf": {
+    "message": "Reduce the images (re-encode as JPEG)"
+  },
+  "lossyZip": {
+    "message": "Also shrink photos, videos and PDFs inside"
+  },
+  "btnCreateZip": {
+    "message": "Create ZIP"
+  },
+  "btnOpen": {
+    "message": "Open"
+  },
+  "targetNone": {
+    "message": "no limit"
+  },
+  "factFiles": {
+    "message": "Files"
+  },
+  "alreadySmall": {
+    "message": "Nothing to gain: the original was already as small as it gets here."
+  },
+  "skippedNote": {
+    "message": "Left as they were: $1"
+  },
+  "hintPdfText": {
+    "message": "PDFs that are mostly text barely shrink."
+  },
+  "errFolder": {
+    "message": "Folders aren't supported. Select the files inside them."
+  },
+  "errPdfProtected": {
+    "message": "This PDF is password-protected."
+  },
+  "errPdfSigned": {
+    "message": "This PDF has a digital signature. Compressing it would break the signature."
+  },
+  "errZipProtected": {
+    "message": "This ZIP is password-protected."
+  },
+  "errZip64": {
+    "message": "ZIP64 archives (over 4 GB or 65,535 files) aren't supported."
+  },
+  "errTooLarge": {
+    "message": "The result would pass 4 GB or 65,000 files."
+  }
+}
